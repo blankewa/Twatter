@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=User
+comment1.params=
+comment1.target=User()
+comment10.params=users
+comment10.target=void\ save_users(java.util.LinkedList)
+comment2.params=new_username\ new_password\ new_name\ new_workplace\ new_town
+comment2.target=User(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment3.params=
+comment3.target=int\ get_id()
+comment4.params=
+comment4.target=java.lang.String\ get_name()
+comment5.params=
+comment5.target=java.lang.String\ get_workplace()
+comment6.params=
+comment6.target=java.lang.String\ get_town()
+comment7.params=
+comment7.target=java.lang.String\ get_password()
+comment8.params=
+comment8.target=java.lang.String\ get_data()
+comment9.params=
+comment9.target=java.util.LinkedList\ load_users()
+numComments=11

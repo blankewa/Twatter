@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=LoginScreen
+comment1.params=
+comment1.target=LoginScreen()
+comment2.params=ae
+comment2.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment3.params=
+comment3.target=void\ displayGUI()
+comment4.params=user
+comment4.target=void\ addUser(User)
+numComments=5
